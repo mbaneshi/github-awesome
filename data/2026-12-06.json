@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-06",
+  "scraped_at": "2026-12-06T15:18:22.957Z",
+  "count": 12,
+  "repos": [
+    {
+      "owner": "Niko1221",
+      "name": "Strata",
+      "full_name": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "total_stars": 53014,
+      "stars_today": 1171,
+      "url": "https://github.com/Niko1221/Strata",
+      "clone_url": "https://github.com/Niko1221/Strata.git"
+    },
+    {
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "full_name": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "total_stars": 91503,
+      "stars_today": 276,
+      "url": "https://github.com/bitcoin/bitcoin",
+      "clone_url": "https://github.com/bitcoin/bitcoin.git"
+    },
+    {
+      "owner": "andrewyng",
+      "name": "openworker",
+      "full_name": "andrewyng/openworker",
+      "description": null,
+      "language": "Python",
+      "total_stars": 21154,
+      "stars_today": 423,
+      "url": "https://github.com/andrewyng/openworker",
+      "clone_url": "https://github.com/andrewyng/openworker.git"
+    },
+    {
+      "owner": "jundot",
+      "name": "omlx",
+      "full_name": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "total_stars": 24644,
+      "stars_today": 307,
+      "url": "https://github.com/jundot/omlx",
+      "clone_url": "https://github.com/jundot/omlx.git"
+    },
+    {
+      "owner": "Infisical",
+      "name": "infisical",
+      "full_name": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "total_stars": 32363,
+      "stars_today": 702,
+      "url": "https://github.com/Infisical/infisical",
+      "clone_url": "https://github.com/Infisical/infisical.git"
+    },
+    {
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "total_stars": 61218,
+      "stars_today": 405,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "clone_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git"
+    },
+    {
+      "owner": "debpalash",
+      "name": "VoiceStudio",
+      "full_name": "debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "total_stars": 124026,
+      "stars_today": 756,
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "clone_url": "https://github.com/debpalash/VoiceStudio.git"
+    },
+    {
+      "owner": "RinDig",
+      "name": "icm-architect",
+      "full_name": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "total_stars": 6824,
+      "stars_today": 2810,
+      "url": "https://github.com/RinDig/icm-architect",
+      "clone_url": "https://github.com/RinDig/icm-architect.git"
+    },
+    {
+      "owner": "unslothai",
+      "name": "unsloth",
+      "full_name": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "total_stars": 81505,
+      "stars_today": 476,
+      "url": "https://github.com/unslothai/unsloth",
+      "clone_url": "https://github.com/unslothai/unsloth.git"
+    },
+    {
+      "owner": "thesysdev",
+      "name": "openui",
+      "full_name": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "total_stars": 18877,
+      "stars_today": 1055,
+      "url": "https://github.com/thesysdev/openui",
+      "clone_url": "https://github.com/thesysdev/openui.git"
+    },
+    {
+      "owner": "ArnasDon",
+      "name": "wacrm",
+      "full_name": "ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "total_stars": 3455,
+      "stars_today": 357,
+      "url": "https://github.com/ArnasDon/wacrm",
+      "clone_url": "https://github.com/ArnasDon/wacrm.git"
+    },
+    {
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "total_stars": 7540,
+      "stars_today": 73,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "clone_url": "https://github.com/BitterSecurity/Decepticon.git"
+    }
+  ]
+}

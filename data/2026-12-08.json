@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-08",
+  "scraped_at": "2026-12-08T17:44:05.513Z",
+  "count": 21,
+  "repos": [
+    {
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "total_stars": 62129,
+      "stars_today": 400,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "clone_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git"
+    },
+    {
+      "owner": "helm",
+      "name": "helm",
+      "full_name": "helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "total_stars": 30683,
+      "stars_today": 60,
+      "url": "https://github.com/helm/helm",
+      "clone_url": "https://github.com/helm/helm.git"
+    },
+    {
+      "owner": "RinDig",
+      "name": "icm-architect",
+      "full_name": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "total_stars": 9833,
+      "stars_today": 1704,
+      "url": "https://github.com/RinDig/icm-architect",
+      "clone_url": "https://github.com/RinDig/icm-architect.git"
+    },
+    {
+      "owner": "ruvnet",
+      "name": "ruflo",
+      "full_name": "ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "language": "TypeScript",
+      "total_stars": 83298,
+      "stars_today": 222,
+      "url": "https://github.com/ruvnet/ruflo",
+      "clone_url": "https://github.com/ruvnet/ruflo.git"
+    },
+    {
+      "owner": "prettier",
+      "name": "prettier",
+      "full_name": "prettier/prettier",
+      "description": "Prettier is an opinionated code formatter.",
+      "language": "JavaScript",
+      "total_stars": 52598,
+      "stars_today": 17,
+      "url": "https://github.com/prettier/prettier",
+      "clone_url": "https://github.com/prettier/prettier.git"
+    },
+    {
+      "owner": "fluxcd",
+      "name": "flux2",
+      "full_name": "fluxcd/flux2",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "language": "Go",
+      "total_stars": 8643,
+      "stars_today": 58,
+      "url": "https://github.com/fluxcd/flux2",
+      "clone_url": "https://github.com/fluxcd/flux2.git"
+    },
+    {
+      "owner": "rohitg00",
+      "name": "ai-engineering-from-scratch",
+      "full_name": "rohitg00/ai-engineering-from-scratch",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "language": "Python",
+      "total_stars": 82289,
+      "stars_today": 219,
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "clone_url": "https://github.com/rohitg00/ai-engineering-from-scratch.git"
+    },
+    {
+      "owner": "thesysdev",
+      "name": "openui",
+      "full_name": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "total_stars": 21350,
+      "stars_today": 1182,
+      "url": "https://github.com/thesysdev/openui",
+      "clone_url": "https://github.com/thesysdev/openui.git"
+    },
+    {
+      "owner": "elastic",
+      "name": "elasticsearch",
+      "full_name": "elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "language": "Java",
+      "total_stars": 79051,
+      "stars_today": 40,
+      "url": "https://github.com/elastic/elasticsearch",
+      "clone_url": "https://github.com/elastic/elasticsearch.git"
+    },
+    {
+      "owner": "nodejs",
+      "name": "node",
+      "full_name": "nodejs/node",
+      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "language": "JavaScript",
+      "total_stars": 123705,
+      "stars_today": 79,
+      "url": "https://github.com/nodejs/node",
+      "clone_url": "https://github.com/nodejs/node.git"
+    },
+    {
+      "owner": "magnitudedev",
+      "name": "magnitude",
+      "full_name": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "total_stars": 12809,
+      "stars_today": 1416,
+      "url": "https://github.com/magnitudedev/magnitude",
+      "clone_url": "https://github.com/magnitudedev/magnitude.git"
+    },
+    {
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "total_stars": 9065,
+      "stars_today": 713,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "clone_url": "https://github.com/BitterSecurity/Decepticon.git"
+    },
+    {
+      "owner": "unslothai",
+      "name": "unsloth",
+      "full_name": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "total_stars": 82446,
+      "stars_today": 464,
+      "url": "https://github.com/unslothai/unsloth",
+      "clone_url": "https://github.com/unslothai/unsloth.git"
+    },
+    {
+      "owner": "rancher",
+      "name": "rancher",
+      "full_name": "rancher/rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
+      "total_stars": 26173,
+      "stars_today": 58,
+      "url": "https://github.com/rancher/rancher",
+      "clone_url": "https://github.com/rancher/rancher.git"
+    },
+    {
+      "owner": "goharbor",
+      "name": "harbor",
+      "full_name": "goharbor/harbor",
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "language": "Go",
+      "total_stars": 29965,
+      "stars_today": 22,
+      "url": "https://github.com/goharbor/harbor",
+      "clone_url": "https://github.com/goharbor/harbor.git"
+    },
+    {
+      "owner": "zeux",
+      "name": "meshoptimizer",
+      "full_name": "zeux/meshoptimizer",
+      "description": "Mesh optimization library that makes meshes smaller and faster to render",
+      "language": "C++",
+      "total_stars": 9257,
+      "stars_today": 54,
+      "url": "https://github.com/zeux/meshoptimizer",
+      "clone_url": "https://github.com/zeux/meshoptimizer.git"
+    },
+    {
+      "owner": "jesdga95",
+      "name": "basalt",
+      "full_name": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "total_stars": 4498,
+      "stars_today": 616,
+      "url": "https://github.com/jesdga95/basalt",
+      "clone_url": "https://github.com/jesdga95/basalt.git"
+    },
+    {
+      "owner": "prometheus",
+      "name": "prometheus",
+      "full_name": "prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "total_stars": 68351,
+      "stars_today": 42,
+      "url": "https://github.com/prometheus/prometheus",
+      "clone_url": "https://github.com/prometheus/prometheus.git"
+    },
+    {
+      "owner": "grafana",
+      "name": "loki",
+      "full_name": "grafana/loki",
+      "description": "Like Prometheus, but for logs.",
+      "language": "Go",
+      "total_stars": 29456,
+      "stars_today": 28,
+      "url": "https://github.com/grafana/loki",
+      "clone_url": "https://github.com/grafana/loki.git"
+    },
+    {
+      "owner": "jackwener",
+      "name": "OpenCLI",
+      "full_name": "jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "total_stars": 32663,
+      "stars_today": 576,
+      "url": "https://github.com/jackwener/OpenCLI",
+      "clone_url": "https://github.com/jackwener/OpenCLI.git"
+    },
+    {
+      "owner": "andrewyng",
+      "name": "openworker",
+      "full_name": "andrewyng/openworker",
+      "description": null,
+      "language": "Python",
+      "total_stars": 22085,
+      "stars_today": 241,
+      "url": "https://github.com/andrewyng/openworker",
+      "clone_url": "https://github.com/andrewyng/openworker.git"
+    }
+  ]
+}

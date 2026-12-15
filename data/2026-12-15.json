@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-15",
+  "scraped_at": "2026-12-15T00:42:27.796Z",
+  "count": 13,
+  "repos": [
+    {
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "full_name": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "total_stars": 104154,
+      "stars_today": 1514,
+      "url": "https://github.com/heygen-com/hyperframes",
+      "clone_url": "https://github.com/heygen-com/hyperframes.git"
+    },
+    {
+      "owner": "mksglu",
+      "name": "context-mode",
+      "full_name": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "total_stars": 40317,
+      "stars_today": 1527,
+      "url": "https://github.com/mksglu/context-mode",
+      "clone_url": "https://github.com/mksglu/context-mode.git"
+    },
+    {
+      "owner": "abhinavxd",
+      "name": "libredesk",
+      "full_name": "abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "total_stars": 4963,
+      "stars_today": 768,
+      "url": "https://github.com/abhinavxd/libredesk",
+      "clone_url": "https://github.com/abhinavxd/libredesk.git"
+    },
+    {
+      "owner": "horizon-rust",
+      "name": "horizon",
+      "full_name": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "total_stars": 12890,
+      "stars_today": 85,
+      "url": "https://github.com/horizon-rust/horizon",
+      "clone_url": "https://github.com/horizon-rust/horizon.git"
+    },
+    {
+      "owner": "openai",
+      "name": "skills",
+      "full_name": "openai/skills",
+      "description": "Skills Catalog for Codex",
+      "language": "Python",
+      "total_stars": 29852,
+      "stars_today": 95,
+      "url": "https://github.com/openai/skills",
+      "clone_url": "https://github.com/openai/skills.git"
+    },
+    {
+      "owner": "Alishahryar1",
+      "name": "free-claude-code",
+      "full_name": "Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "total_stars": 80010,
+      "stars_today": 496,
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "clone_url": "https://github.com/Alishahryar1/free-claude-code.git"
+    },
+    {
+      "owner": "twobirdsfly",
+      "name": "Hentai-Park",
+      "full_name": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "total_stars": 14933,
+      "stars_today": 3377,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "clone_url": "https://github.com/twobirdsfly/Hentai-Park.git"
+    },
+    {
+      "owner": "AlexsJones",
+      "name": "llmfit",
+      "full_name": "AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "total_stars": 40750,
+      "stars_today": 547,
+      "url": "https://github.com/AlexsJones/llmfit",
+      "clone_url": "https://github.com/AlexsJones/llmfit.git"
+    },
+    {
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "full_name": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "total_stars": 54061,
+      "stars_today": 673,
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "clone_url": "https://github.com/KeygraphHQ/shannon.git"
+    },
+    {
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "full_name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "total_stars": 272291,
+      "stars_today": 671,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "clone_url": "https://github.com/NousResearch/hermes-agent.git"
+    },
+    {
+      "owner": "qbittorrent",
+      "name": "qBittorrent",
+      "full_name": "qbittorrent/qBittorrent",
+      "description": "qBittorrent BitTorrent client",
+      "language": "C++",
+      "total_stars": 42597,
+      "stars_today": 45,
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "clone_url": "https://github.com/qbittorrent/qBittorrent.git"
+    },
+    {
+      "owner": "openai",
+      "name": "openai-cookbook",
+      "full_name": "openai/openai-cookbook",
+      "description": "Examples and guides for using the OpenAI API",
+      "language": "Jupyter Notebook",
+      "total_stars": 78118,
+      "stars_today": 61,
+      "url": "https://github.com/openai/openai-cookbook",
+      "clone_url": "https://github.com/openai/openai-cookbook.git"
+    },
+    {
+      "owner": "Genymobile",
+      "name": "scrcpy",
+      "full_name": "Genymobile/scrcpy",
+      "description": "Display and control your Android device",
+      "language": "C",
+      "total_stars": 157790,
+      "stars_today": 174,
+      "url": "https://github.com/Genymobile/scrcpy",
+      "clone_url": "https://github.com/Genymobile/scrcpy.git"
+    }
+  ]
+}

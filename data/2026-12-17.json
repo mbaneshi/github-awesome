@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-17",
+  "scraped_at": "2026-12-17T12:28:42.890Z",
+  "count": 11,
+  "repos": [
+    {
+      "owner": "openai",
+      "name": "plugins",
+      "full_name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "total_stars": 10725,
+      "stars_today": 1238,
+      "url": "https://github.com/openai/plugins",
+      "clone_url": "https://github.com/openai/plugins.git"
+    },
+    {
+      "owner": "mattpocock",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "total_stars": 350302,
+      "stars_today": 1341,
+      "url": "https://github.com/mattpocock/skills",
+      "clone_url": "https://github.com/mattpocock/skills.git"
+    },
+    {
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "total_stars": 71953,
+      "stars_today": 1270,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "clone_url": "https://github.com/shanraisshan/claude-code-best-practice.git"
+    },
+    {
+      "owner": "google-gemini",
+      "name": "gemini-skills",
+      "full_name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "total_stars": 5652,
+      "stars_today": 242,
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "clone_url": "https://github.com/google-gemini/gemini-skills.git"
+    },
+    {
+      "owner": "danieldaeschle",
+      "name": "rusty-teams",
+      "full_name": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "total_stars": 2891,
+      "stars_today": 669,
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "clone_url": "https://github.com/danieldaeschle/rusty-teams.git"
+    },
+    {
+      "owner": "gofiber",
+      "name": "fiber",
+      "full_name": "gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "total_stars": 40846,
+      "stars_today": 388,
+      "url": "https://github.com/gofiber/fiber",
+      "clone_url": "https://github.com/gofiber/fiber.git"
+    },
+    {
+      "owner": "commaai",
+      "name": "openpilot",
+      "full_name": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "total_stars": 64948,
+      "stars_today": 359,
+      "url": "https://github.com/commaai/openpilot",
+      "clone_url": "https://github.com/commaai/openpilot.git"
+    },
+    {
+      "owner": "aquasecurity",
+      "name": "trivy",
+      "full_name": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "total_stars": 40676,
+      "stars_today": 366,
+      "url": "https://github.com/aquasecurity/trivy",
+      "clone_url": "https://github.com/aquasecurity/trivy.git"
+    },
+    {
+      "owner": "Zaneris",
+      "name": "passenger",
+      "full_name": "Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "total_stars": 2050,
+      "stars_today": 388,
+      "url": "https://github.com/Zaneris/passenger",
+      "clone_url": "https://github.com/Zaneris/passenger.git"
+    },
+    {
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "total_stars": 18606,
+      "stars_today": 1432,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "clone_url": "https://github.com/BitterSecurity/Decepticon.git"
+    },
+    {
+      "owner": "obra",
+      "name": "superpowers",
+      "full_name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "total_stars": 339464,
+      "stars_today": 576,
+      "url": "https://github.com/obra/superpowers",
+      "clone_url": "https://github.com/obra/superpowers.git"
+    }
+  ]
+}

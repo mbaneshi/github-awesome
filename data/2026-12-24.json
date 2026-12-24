@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-24",
+  "scraped_at": "2026-12-24T13:19:28.338Z",
+  "count": 17,
+  "repos": [
+    {
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "total_stars": 169254,
+      "stars_today": 1267,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "clone_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git"
+    },
+    {
+      "owner": "google-gemini",
+      "name": "demolab",
+      "full_name": "google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "total_stars": 8998,
+      "stars_today": 550,
+      "url": "https://github.com/google-gemini/demolab",
+      "clone_url": "https://github.com/google-gemini/demolab.git"
+    },
+    {
+      "owner": "google",
+      "name": "skills",
+      "full_name": "google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "total_stars": 27246,
+      "stars_today": 265,
+      "url": "https://github.com/google/skills",
+      "clone_url": "https://github.com/google/skills.git"
+    },
+    {
+      "owner": "NVIDIA",
+      "name": "NOCA",
+      "full_name": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "total_stars": 11765,
+      "stars_today": 1654,
+      "url": "https://github.com/NVIDIA/NOCA",
+      "clone_url": "https://github.com/NVIDIA/NOCA.git"
+    },
+    {
+      "owner": "earendil-works",
+      "name": "pi",
+      "full_name": "earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript",
+      "total_stars": 129198,
+      "stars_today": 424,
+      "url": "https://github.com/earendil-works/pi",
+      "clone_url": "https://github.com/earendil-works/pi.git"
+    },
+    {
+      "owner": "stablyai",
+      "name": "orca",
+      "full_name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "total_stars": 209858,
+      "stars_today": 3007,
+      "url": "https://github.com/stablyai/orca",
+      "clone_url": "https://github.com/stablyai/orca.git"
+    },
+    {
+      "owner": "kalil0321",
+      "name": "reverse-api-engineer",
+      "full_name": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "total_stars": 9363,
+      "stars_today": 851,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "clone_url": "https://github.com/kalil0321/reverse-api-engineer.git"
+    },
+    {
+      "owner": "f",
+      "name": "prompts.chat",
+      "full_name": "f/prompts.chat",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "language": "MDX",
+      "total_stars": 180800,
+      "stars_today": 146,
+      "url": "https://github.com/f/prompts.chat",
+      "clone_url": "https://github.com/f/prompts.chat.git"
+    },
+    {
+      "owner": "hacksider",
+      "name": "Deep-Live-Cam",
+      "full_name": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "total_stars": 101620,
+      "stars_today": 447,
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "clone_url": "https://github.com/hacksider/Deep-Live-Cam.git"
+    },
+    {
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "full_name": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "total_stars": 60652,
+      "stars_today": 440,
+      "url": "https://github.com/alibaba/open-code-review",
+      "clone_url": "https://github.com/alibaba/open-code-review.git"
+    },
+    {
+      "owner": "BerriAI",
+      "name": "litellm",
+      "full_name": "BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "language": "Python",
+      "total_stars": 65685,
+      "stars_today": 80,
+      "url": "https://github.com/BerriAI/litellm",
+      "clone_url": "https://github.com/BerriAI/litellm.git"
+    },
+    {
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "full_name": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "total_stars": 13934,
+      "stars_today": 378,
+      "url": "https://github.com/fastrepl/anarlog",
+      "clone_url": "https://github.com/fastrepl/anarlog.git"
+    },
+    {
+      "owner": "anthropics",
+      "name": "skills",
+      "full_name": "anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "total_stars": 211558,
+      "stars_today": 417,
+      "url": "https://github.com/anthropics/skills",
+      "clone_url": "https://github.com/anthropics/skills.git"
+    },
+    {
+      "owner": "pingdotgg",
+      "name": "t3code",
+      "full_name": "pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "total_stars": 110417,
+      "stars_today": 1050,
+      "url": "https://github.com/pingdotgg/t3code",
+      "clone_url": "https://github.com/pingdotgg/t3code.git"
+    },
+    {
+      "owner": "anthropics",
+      "name": "sandbox-runtime",
+      "full_name": "anthropics/sandbox-runtime",
+      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "language": "TypeScript",
+      "total_stars": 8136,
+      "stars_today": 429,
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "clone_url": "https://github.com/anthropics/sandbox-runtime.git"
+    },
+    {
+      "owner": "pydantic",
+      "name": "monty",
+      "full_name": "pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "language": "Rust",
+      "total_stars": 9749,
+      "stars_today": 124,
+      "url": "https://github.com/pydantic/monty",
+      "clone_url": "https://github.com/pydantic/monty.git"
+    },
+    {
+      "owner": "x119",
+      "name": "OpenIHU",
+      "full_name": "x119/OpenIHU",
+      "description": "Take control of your Volvo.",
+      "language": "Python",
+      "total_stars": 180,
+      "stars_today": 37,
+      "url": "https://github.com/x119/OpenIHU",
+      "clone_url": "https://github.com/x119/OpenIHU.git"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-30",
+  "scraped_at": "2026-12-30T13:44:12.378Z",
+  "count": 16,
+  "repos": [
+    {
+      "owner": "cursor",
+      "name": "plugins",
+      "full_name": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "total_stars": 31788,
+      "stars_today": 2631,
+      "url": "https://github.com/cursor/plugins",
+      "clone_url": "https://github.com/cursor/plugins.git"
+    },
+    {
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "full_name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "total_stars": 14364,
+      "stars_today": 2252,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "clone_url": "https://github.com/0x0funky/agent-sprite-forge.git"
+    },
+    {
+      "owner": "mattpocock",
+      "name": "skills",
+      "full_name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "total_stars": 361819,
+      "stars_today": 1703,
+      "url": "https://github.com/mattpocock/skills",
+      "clone_url": "https://github.com/mattpocock/skills.git"
+    },
+    {
+      "owner": "OpenBMB",
+      "name": "VoxCPM",
+      "full_name": "OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "language": "Python",
+      "total_stars": 46397,
+      "stars_today": 864,
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "clone_url": "https://github.com/OpenBMB/VoxCPM.git"
+    },
+    {
+      "owner": "pbakaus",
+      "name": "impeccable",
+      "full_name": "pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "total_stars": 133580,
+      "stars_today": 1077,
+      "url": "https://github.com/pbakaus/impeccable",
+      "clone_url": "https://github.com/pbakaus/impeccable.git"
+    },
+    {
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "full_name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "total_stars": 31395,
+      "stars_today": 2028,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "clone_url": "https://github.com/BitterSecurity/Decepticon.git"
+    },
+    {
+      "owner": "infiniflow",
+      "name": "ragflow",
+      "full_name": "infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "total_stars": 97032,
+      "stars_today": 626,
+      "url": "https://github.com/infiniflow/ragflow",
+      "clone_url": "https://github.com/infiniflow/ragflow.git"
+    },
+    {
+      "owner": "thisnick",
+      "name": "agent-wechat",
+      "full_name": "thisnick/agent-wechat",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "language": "HTML",
+      "total_stars": 5714,
+      "stars_today": 978,
+      "url": "https://github.com/thisnick/agent-wechat",
+      "clone_url": "https://github.com/thisnick/agent-wechat.git"
+    },
+    {
+      "owner": "coreyhaines31",
+      "name": "marketingskills",
+      "full_name": "coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "language": "JavaScript",
+      "total_stars": 69640,
+      "stars_today": 375,
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "clone_url": "https://github.com/coreyhaines31/marketingskills.git"
+    },
+    {
+      "owner": "opendatalab",
+      "name": "MinerU",
+      "full_name": "opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "total_stars": 89355,
+      "stars_today": 1025,
+      "url": "https://github.com/opendatalab/MinerU",
+      "clone_url": "https://github.com/opendatalab/MinerU.git"
+    },
+    {
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "full_name": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "total_stars": 225886,
+      "stars_today": 504,
+      "url": "https://github.com/firecrawl/firecrawl",
+      "clone_url": "https://github.com/firecrawl/firecrawl.git"
+    },
+    {
+      "owner": "obra",
+      "name": "superpowers",
+      "full_name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "total_stars": 345864,
+      "stars_today": 584,
+      "url": "https://github.com/obra/superpowers",
+      "clone_url": "https://github.com/obra/superpowers.git"
+    },
+    {
+      "owner": "physicsdolphin",
+      "name": "nv-uefi-unlocker",
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "total_stars": 5214,
+      "stars_today": 1217,
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "clone_url": "https://github.com/physicsdolphin/nv-uefi-unlocker.git"
+    },
+    {
+      "owner": "yushui2022",
+      "name": "Moltskin-Browser",
+      "full_name": "yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "language": "Python",
+      "total_stars": 2569,
+      "stars_today": 480,
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "clone_url": "https://github.com/yushui2022/Moltskin-Browser.git"
+    },
+    {
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "full_name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "total_stars": 277920,
+      "stars_today": 779,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "clone_url": "https://github.com/NousResearch/hermes-agent.git"
+    },
+    {
+      "owner": "togg53192-cmd",
+      "name": "jailbreaks",
+      "full_name": "togg53192-cmd/jailbreaks",
+      "description": "LIST OF ALL MY JAILBREAKS",
+      "language": null,
+      "total_stars": 32376,
+      "stars_today": 1158,
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "clone_url": "https://github.com/togg53192-cmd/jailbreaks.git"
+    }
+  ]
+}

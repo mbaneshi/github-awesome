@@ -1,5 +1,5 @@
 {
-  "Python": 301,
+  "Python": 302,
   "TypeScript": 206,
   "Rust": 86,
   "JavaScript": 74,
@@ -9,9 +9,9 @@
   "Jupyter Notebook": 20,
   "Java": 18,
   "Shell": 17,
+  "HTML": 16,
   "Swift": 16,
   "C#": 16,
-  "HTML": 15,
   "Kotlin": 12,
   "Dart": 6,
   "Ruby": 4,
